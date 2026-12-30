@@ -15,7 +15,7 @@ TIMESTAMP=$(date "+%Y-%m-%d %H:%M:%S")
 
 
 if [ $USERID -ne 0 ]; then
-    echo "$TIMESTAMP [ERROR] $R Please run  this script with root acess" | tee -a $LOGS_FILE
+    echo "$TIMESTAMP [ERROR] $R Please run  this script with root acess $N" | tee -a $LOGS_FILE
     exit 1
 fi
 
@@ -24,7 +24,7 @@ VALIDATE(){
         echo -e "$TIMESTAMP [ERROR] $2 ...  $R FAILURE $N" | tee -a $LOGS_FILE
         exit 1
     else
-         echo -e "$TIMESTAMP [INFO] $3 ...  $G SUCCESS $N" | tee -a $LOGS_FILE
+         echo -e "$TIMESTAMP [INFO] $2 ...  $G SUCCESS $N" | tee -a $LOGS_FILE
     fi
 }
 
