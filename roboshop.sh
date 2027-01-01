@@ -32,7 +32,7 @@ do
     fi
 
     aws route53 change-resource-record-sets \
-  --hosted-zone-id Z0123456789ABCDEFGHI \
+  --hosted-zone-id Z0754643CFOHCC9EL6WD  \
   --change-batch '
     {
   "Comment": "Update A record to new target IP",
