@@ -1,7 +1,7 @@
 #!/bin/bash
 
 AMI_ID="ami-0055977a6e828a4f4"
-ZONE_id="Z0754643CFOHCC9EL6WD"
+ZONE_ID="Z0754643CFOHCC9EL6WD"
 DOMAIN_NAME="piple.site"
 
 for instance in $@
