@@ -30,11 +30,11 @@ VALIDATE(){
 
 
 dnf install mysql-server -y &>> $LOGS_FILE
-VALIDATE $? "Installing MongoDB"
+VALIDATE $? "Installing MYSQL"
 
 systemctl enable mysqld  &>> $LOGS_FILE
 systemctl start mysqld   &>> $LOGS_FILE
-VALIDATE $? "Starting and enabling MongoDB"
+VALIDATE $? "Starting and enabling MYSQL"
 
 mysql_secure_installation --set-root-pass RoboShop@1
 VALIDATE $? "Setting up root password"
