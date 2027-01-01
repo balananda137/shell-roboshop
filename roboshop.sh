@@ -40,11 +40,11 @@ do
     {
       "Action": "UPSERT",
       "ResourceRecordSet": {
-        "Name": "app.example.com",
+        "Name": "'$R53_RECORD'",
         "Type": "A",
-        "TTL": 60,
+        "TTL": 1,
         "ResourceRecords": [
-          { "Value": "203.0.113.10" }
+          { "Value": "$IP" }
         ]
       }
     }
